@@ -1,0 +1,5 @@
+{
+  "tool": "env_validator",
+  "title": "ENV Validator Tool",
+  "description": "Validate .env file formatting instantly."
+}

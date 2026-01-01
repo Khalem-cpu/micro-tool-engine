@@ -1,0 +1,5 @@
+{
+  "tool": "text_remove_punctuation",
+  "title": "Remove Punctuation Tool",
+  "description": "Strip punctuation from any text."
+}

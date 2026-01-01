@@ -1,0 +1,5 @@
+{
+  "tool": "text_unique_lines",
+  "title": "Unique Lines Tool",
+  "description": "Remove duplicate lines from text."
+}

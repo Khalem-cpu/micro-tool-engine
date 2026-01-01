@@ -1,0 +1,5 @@
+{
+  "tool": "email_extractor",
+  "title": "Email Extractor Tool",
+  "description": "Extract all email addresses from text."
+}

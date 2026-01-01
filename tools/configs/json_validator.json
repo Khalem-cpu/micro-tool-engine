@@ -1,0 +1,5 @@
+{
+  "tool": "json_validator",
+  "title": "JSON Validator Tool",
+  "description": "Check whether JSON is valid or broken."
+}

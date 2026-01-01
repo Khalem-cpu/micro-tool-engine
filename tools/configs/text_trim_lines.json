@@ -1,0 +1,5 @@
+{
+  "tool": "text_trim_lines",
+  "title": "Trim Text Lines Tool",
+  "description": "Trim whitespace from each line of text."
+}

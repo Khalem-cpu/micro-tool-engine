@@ -1,0 +1,5 @@
+{
+  "tool": "whitespace_cleaner",
+  "title": "Whitespace Cleaner Tool",
+  "description": "Remove extra spaces and clean text formatting."
+}
